@@ -1,0 +1,45 @@
+/* ═══════════════════════════════════════
+   variables.css — Design tokens & colors
+   ═══════════════════════════════════════
+   ✏️  Edit these to change the whole site's
+       color scheme in one place!
+   ═══════════════════════════════════════ */
+
+:root {
+  /* ── Color Palette ── */
+  --pink:     #f7c5e0;
+  --pink2:    #f0a0cc;
+  --purple:   #c084f5;
+  --purple2:  #9b5de5;
+  --lilac:    #d9b8ff;
+  --white:    #fdf8ff;
+  --off:      #f3ecff;
+  --dark:     #2a0845;
+  --mid:      #6b3fa0;
+
+  /* ── Typography ── */
+  --font-display: 'Playfair Display', serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-italic:  'Cormorant Garamond', serif;
+
+  /* ── Spacing ── */
+  --section-padding: 6rem 5vw;
+  --nav-height: 72px;
+
+  /* ── Border Radius ── */
+  --radius-sm:  8px;
+  --radius-md:  18px;
+  --radius-lg:  24px;
+  --radius-pill: 99px;
+
+  /* ── Shadows ── */
+  --shadow-card:   0 4px 20px rgba(155, 93, 229, 0.08);
+  --shadow-hover:  0 18px 40px rgba(155, 93, 229, 0.18);
+  --shadow-glow:   0 8px 24px rgba(155, 93, 229, 0.35);
+  --shadow-strong: 0 14px 36px rgba(155, 93, 229, 0.50);
+
+  /* ── Transitions ── */
+  --transition-fast:   0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow:   0.7s ease;
+}

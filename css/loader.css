@@ -1,0 +1,68 @@
+/* ═══════════════════════════════════════
+   loader.css — Intro loading screen
+   ═══════════════════════════════════════ */
+
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  background: var(--dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 18px;
+  animation: loaderFade 0.6s ease 2.4s forwards;
+}
+
+.loader-name {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  color: transparent;
+  background: linear-gradient(135deg, var(--pink), var(--purple), var(--lilac));
+  -webkit-background-clip: text;
+  background-clip: text;
+  letter-spacing: 0.06em;
+  animation: nameReveal 1.8s cubic-bezier(0.77, 0, 0.18, 1) 0.2s both;
+}
+
+.loader-bar {
+  width: 220px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.loader-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--pink2), var(--purple));
+  border-radius: 99px;
+  animation: barFill 1.8s ease 0.3s both;
+}
+
+@keyframes nameReveal {
+  from {
+    opacity: 0;
+    letter-spacing: 0.25em;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.06em;
+    transform: translateY(0);
+  }
+}
+
+@keyframes barFill {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+
+@keyframes loaderFade {
+  to {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+}

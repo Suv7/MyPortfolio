@@ -1,0 +1,66 @@
+/* ═══════════════════════════════════════
+   experience.css — Timeline / experience
+   ═══════════════════════════════════════ */
+
+#experience {
+  background: var(--off);
+}
+
+/* ── Timeline ── */
+.timeline {
+  margin-top: 3rem;
+  position: relative;
+  padding-left: 2rem;
+}
+
+/* Vertical line */
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: linear-gradient(var(--pink2), var(--purple), var(--lilac));
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.8rem;
+  padding-left: 2rem;
+}
+
+/* ── Pulsing Dot ── */
+.timeline-dot {
+  position: absolute;
+  left: -2.57rem;
+  top: 0.3rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--pink2), var(--purple));
+  box-shadow:
+    0 0 0 4px rgba(192, 132, 245, 0.2),
+    0 0 12px rgba(192, 132, 245, 0.4);
+  animation: pulseDot 2.5s ease-in-out infinite;
+}
+
+.tl-role {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.tl-org {
+  font-size: 0.88rem;
+  color: var(--mid);
+  margin: 0.2rem 0 0.6rem;
+  font-weight: 500;
+}
+
+.tl-desc {
+  font-size: 0.9rem;
+  color: #5a3e7a;
+  line-height: 1.75;
+}

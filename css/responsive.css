@@ -1,0 +1,67 @@
+/* ═══════════════════════════════════════
+   responsive.css — Mobile & tablet styles
+   ✏️  Edit breakpoints here as needed
+   ═══════════════════════════════════════ */
+
+/* ── Tablet (≤ 900px) ── */
+@media (max-width: 900px) {
+  #hero {
+    grid-template-columns: 1fr;
+    padding: 7rem 5vw 5rem;
+    text-align: center;
+  }
+
+  .hero-visual {
+    margin-top: 2rem;
+  }
+
+  .hero-btns {
+    justify-content: center;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Hide nav links on mobile (add a hamburger menu if you want later) */
+  nav .nav-links {
+    display: none;
+  }
+}
+
+/* ── Mobile (≤ 600px) ── */
+@media (max-width: 600px) {
+  .avatar-wrapper {
+    width: 260px;
+    height: 260px;
+  }
+
+  .avatar-inner {
+    inset: 22px;
+  }
+
+  .avatar-initials {
+    font-size: 3.5rem;
+  }
+
+  .badge.b1,
+  .badge.b3 {
+    left: -10px;
+    right: auto;
+  }
+
+  .badge.b2,
+  .badge.b4 {
+    right: -10px;
+    left: auto;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,65 @@
+/* ═══════════════════════════════════════
+   animations.css — All @keyframes
+   ═══════════════════════════════════════ */
+
+/* ── Hero entrance ── */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Name shimmer ── */
+@keyframes shimmer {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ── Background mesh shift ── */
+@keyframes meshShift {
+  from { filter: hue-rotate(0deg); }
+  to   { filter: hue-rotate(12deg); }
+}
+
+/* ── Floating blobs ── */
+@keyframes blobFloat {
+  from { transform: translateY(0) scale(1); }
+  to   { transform: translateY(-30px) scale(1.08); }
+}
+
+/* ── Avatar ring spin ── */
+@keyframes spinRing {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ── Floating badges ── */
+@keyframes badgeFloat {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-10px); }
+}
+
+/* ── Timeline dot pulse ── */
+@keyframes pulseDot {
+  0%, 100% {
+    box-shadow:
+      0 0 0 4px rgba(192, 132, 245, 0.2),
+      0 0 12px rgba(192, 132, 245, 0.4);
+  }
+  50% {
+    box-shadow:
+      0 0 0 8px rgba(192, 132, 245, 0.1),
+      0 0 20px rgba(192, 132, 245, 0.6);
+  }
+}
+
+/* ── Contact decorative rings ── */
+@keyframes expandRing {
+  0%, 100% { opacity: 0.3; }
+  50%       { opacity: 0.08; }
+}

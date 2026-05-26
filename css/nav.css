@@ -1,0 +1,69 @@
+/* ═══════════════════════════════════════
+   nav.css — Top navigation bar
+   ═══════════════════════════════════════ */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.4rem 5vw;
+  backdrop-filter: blur(18px);
+  background: rgba(253, 248, 255, 0.7);
+  border-bottom: 1px solid rgba(192, 132, 245, 0.15);
+  transition: box-shadow var(--transition-normal);
+}
+
+nav.scrolled {
+  box-shadow: 0 8px 30px rgba(155, 93, 229, 0.1);
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--purple2), var(--pink2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 0.03em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2.2rem;
+}
+
+.nav-links a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--mid);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  position: relative;
+  transition: color var(--transition-normal);
+}
+
+/* Animated underline on hover */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, var(--pink2), var(--purple));
+  transition: right 0.35s ease;
+}
+
+.nav-links a:hover::after {
+  right: 0;
+}
+
+.nav-links a:hover {
+  color: var(--purple2);
+}

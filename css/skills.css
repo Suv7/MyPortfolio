@@ -1,0 +1,80 @@
+/* ═══════════════════════════════════════
+   skills.css — Skills section styles
+   ═══════════════════════════════════════ */
+
+#skills {
+  background: var(--white);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.4rem;
+  margin-top: 3rem;
+}
+
+/* ── Skill Cards ── */
+.skill-card {
+  border-radius: 20px;
+  padding: 1.8rem;
+  background: rgba(253, 248, 255, 0.9);
+  border: 1px solid rgba(192, 132, 245, 0.2);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top accent bar */
+.skill-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--pink2), var(--purple), var(--lilac));
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
+
+.skill-icon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.skill-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 0.4rem;
+}
+
+.skill-desc {
+  font-size: 0.85rem;
+  color: #7a5a9e;
+  line-height: 1.6;
+}
+
+/* ── Skill Progress Bars ── */
+.skill-bar-wrap {
+  margin-top: 1rem;
+}
+
+.skill-bar-bg {
+  background: rgba(192, 132, 245, 0.15);
+  border-radius: var(--radius-pill);
+  height: 4px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  width: 0;                /* starts at 0 — JS sets real width on scroll */
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--pink2), var(--purple));
+  transition: width 1s ease 0.2s;
+}

@@ -1,0 +1,39 @@
+/* ═══════════════════════════════════════
+   tools.css — Tools / toolkit section
+   ═══════════════════════════════════════ */
+
+#tools {
+  background: var(--white);
+}
+
+.tools-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.tool-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.4rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid rgba(192, 132, 245, 0.25);
+  border-radius: var(--radius-pill);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--dark);
+  box-shadow: 0 4px 14px rgba(155, 93, 229, 0.08);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal), background var(--transition-normal);
+}
+
+.tool-pill:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 12px 28px rgba(155, 93, 229, 0.2);
+  background: linear-gradient(135deg, rgba(240, 160, 204, 0.2), rgba(192, 132, 245, 0.2));
+}
+
+.tool-pill .emoji {
+  font-size: 1.2rem;
+}

@@ -1,0 +1,96 @@
+/* ═══════════════════════════════════════
+   contact.css — Contact section styles
+   ═══════════════════════════════════════ */
+
+#contact {
+  background: linear-gradient(160deg, var(--dark) 0%, #3d0f6b 60%, #1a0035 100%);
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+#contact .section-label {
+  color: var(--lilac);
+  background: rgba(217, 184, 255, 0.12);
+  border-color: rgba(217, 184, 255, 0.25);
+}
+
+#contact .section-title {
+  color: #fff;
+}
+
+#contact .section-title em {
+  background: linear-gradient(135deg, var(--pink), var(--lilac));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.contact-content {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-sub {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 1rem auto 3rem;
+  max-width: 480px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.8rem 1.6rem;
+  border-radius: var(--radius-pill);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-link:hover {
+  transform: translateY(-4px);
+}
+
+.cl-email {
+  background: linear-gradient(135deg, var(--pink2), var(--purple));
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(240, 160, 204, 0.3);
+}
+
+.cl-email:hover {
+  box-shadow: 0 14px 36px rgba(240, 160, 204, 0.45);
+}
+
+.cl-other {
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.cl-other:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Decorative Rings ── */
+.contact-bg-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.06);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: expandRing 8s ease-in-out infinite;
+}
+
+.cr1 { width: 300px; height: 300px; animation-delay: 0s; }
+.cr2 { width: 500px; height: 500px; animation-delay: 1.5s; }
+.cr3 { width: 700px; height: 700px; animation-delay: 3s; }
